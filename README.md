@@ -66,7 +66,7 @@ Future iterations would explore:
 - Fallback mechanisms for model scoring failures.
 
 These features would be prioritised based on customer impact, business value, technical feasibility and operational risk.
-
+I created a [product backlog](https://github.com/k2456896/fintech-risk-escalation-systems/issues) outlining six proposed improvements. Each issue explains the problem it addresses, its business value, acceptance criteria, priority and how its success could be measured. outlining six proposed improvements. Each issue explains the problem it addresses, its business value, acceptance criteria, priority and how its success could be measured.
 ## Technologies & Execution
 
 Built using Python, Google Colab and GitHub.
